@@ -16,6 +16,8 @@ categories:
 Learn to efficiently identify dropped leads using the 7Targets Chrome Extension within Gmail. Discover how to spot potential customers who've lost interest and reactivate them. This tutorial guides you through authorizing the extension, identifying dropped leads, and reviving them for increased sales. Unlock the power of the 7Targets dropped leads Extension to boost your lead management and business growth.
 
 ## Installing the Extension {#installing-the-extension}
+For Smart Paste and adding contacts from tables, see [Install and use the 7Targets Chrome extension]({{ site.baseurl }}/how-to/install-and-use-7targets-chrome-extension/).
+
 To get started with the 7Targets Chrome Extension, follow these simple steps:
 
 1. Visit the Chrome Web Store and search for "7Targets Dropped Leads Extension" or download it from [this link](https://chromewebstore.google.com/detail/7targets-extension/jdagdkmbgnecfjoilogkenbgonehpomi).
