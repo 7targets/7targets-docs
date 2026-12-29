@@ -14,6 +14,8 @@ categories:
   - How-To
 ---
 
+**[Download 7Targets 1.8.5 ZIP]({{ site.baseurl }}/downloads/7Targets-1.8.5.zip)** for testing · [Manual installation instructions](#download)
+
 ## Install and sign in {#install}
 
 1. Open [7Targets in the Chrome Web Store](https://chromewebstore.google.com/detail/7targets-extension/jdagdkmbgnecfjoilogkenbgonehpomi) in Chrome on your computer. Choose **Add to Chrome**, review the permissions and select **Add extension**.
