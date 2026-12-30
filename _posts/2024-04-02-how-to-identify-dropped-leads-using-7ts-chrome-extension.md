@@ -20,7 +20,7 @@ For Smart Paste and adding contacts from tables, see [Install and use the 7Targe
 
 To get started with the 7Targets Chrome Extension, follow these simple steps:
 
-1. Visit the Chrome Web Store and search for "7Targets Dropped Leads Extension" or download it from [this link](https://chromewebstore.google.com/detail/7targets-extension/jdagdkmbgnecfjoilogkenbgonehpomi).
+1. Install the [7Targets Extension](https://chromewebstore.google.com/detail/7targets-extension/jdagdkmbgnecfjoilogkenbgonehpomi) only from the Chrome Web Store.
 
 2. Once you've found the extension, click on the "Add to Chrome" button to start the installation process.
 

@@ -9,20 +9,19 @@ sidebar:
   - {id: paste, text: Use Smart Paste}
   - {id: review, text: Review and schedule}
   - {id: gmail, text: Dropped Leads}
-  - {id: download, text: Manual download}
 categories:
   - How-To
 ---
 
-**[Download 7Targets 1.8.5 ZIP]({{ site.baseurl }}/downloads/7Targets-1.8.5.zip)** for testing · [Manual installation instructions](#download)
+Install the 7Targets extension only from the **[Chrome Web Store](https://chromewebstore.google.com/detail/7targets-extension/jdagdkmbgnecfjoilogkenbgonehpomi)**.
 
 ## Install and sign in {#install}
 
-1. Open [7Targets in the Chrome Web Store](https://chromewebstore.google.com/detail/7targets-extension/jdagdkmbgnecfjoilogkenbgonehpomi) in Chrome on your computer. Choose **Add to Chrome**, review the permissions and select **Add extension**.
+1. On your computer, open the link above in Chrome. Choose **Add to Chrome**, review the permissions and select **Add extension**.
 2. Click the puzzle piece in Chrome's toolbar. Pin **7Targets Extension**, then click its icon to open the side panel.
 3. Sign in with your 7Targets account. Use the same account you use at [solution.7targets.com](https://solution.7targets.com/).
 
-**Only see Dropped Leads?** Check the version under Chrome → Extensions → Manage Extensions. The lead capture steps below describe version 1.8.5. The Store may still offer an earlier version.
+**Already installed?** Open the extension and select **Add leads** to capture contacts or **Dropped Leads** to check Gmail.
 
 ## Add selected rows from Lusha or another table {#rows}
 
@@ -52,11 +51,3 @@ Check the assistant and sequence, even when they are already filled in. Choose t
 Open **Dropped Leads** in the panel. If you see **Stop scheduled checks**, leave it alone to keep your schedule running. To set up a new connection, select **Allow Gmail access**, choose the matching Google account and review the permissions. Authorization starts an initial check. Look for the **Dropped Leads** label in Gmail.
 
 If authorization fails, verify that you installed the Store version and selected the right account. See the [illustrated Dropped Leads guide]({{ site.baseurl }}/how-to/how-to-identify-dropped-leads-using-7ts-chrome-extension/).
-
-## Manual download for testing {#download}
-
-[Download 7Targets 1.8.5 ZIP]({{ site.baseurl }}/downloads/7Targets-1.8.5.zip) · [Verify the SHA-256 checksum]({{ site.baseurl }}/downloads/7Targets-1.8.5.sha256)
-
-Use a separate Chrome profile for testing. Extract the ZIP, open `chrome://extensions`, enable **Developer mode**, choose **Load unpacked** and select the folder containing `manifest.json`. Leave your existing installation in your usual profile.
-
-This manual build does not update automatically. Its extension ID differs from the Store ID, so Google sign-in and Gmail authorization may fail. Use email and password for lead capture testing and the Store installation for Gmail.
