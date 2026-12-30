@@ -5,6 +5,7 @@ description: Add contacts from Lusha, Apollo or a spreadsheet, review follow-ups
 type: How-to
 sidebar:
   - {id: install, text: Install and sign in}
+  - {id: update, text: Update the extension}
   - {id: rows, text: Add selected rows}
   - {id: paste, text: Use Smart Paste}
   - {id: review, text: Review and schedule}
@@ -22,6 +23,20 @@ Install the 7Targets extension only from the **[Chrome Web Store](https://chrome
 3. Sign in with your 7Targets account. Use the same account you use at [solution.7targets.com](https://solution.7targets.com/).
 
 **Already installed?** Open the extension and select **Add leads** to capture contacts or **Dropped Leads** to check Gmail.
+
+## Update the extension {#update}
+
+Chrome automatically checks the Chrome Web Store for updates when it starts and every few hours. Finish any work in the 7Targets side panel and close it so Chrome can apply the update. You can keep your existing installation.
+
+To check for an update now, follow these steps.
+
+1. Type `chrome://extensions` in the Chrome address bar and press **Enter**.
+2. Turn on **Developer mode** in the top-right corner.
+3. Click **Update**. Chrome checks **all installed extensions** for updates.
+4. Find **7Targets Extension** and click **Details**. Compare the installed **Version** with the version under **Details** on the [Chrome Web Store listing](https://chromewebstore.google.com/detail/7targets-extension/jdagdkmbgnecfjoilogkenbgonehpomi).
+5. If you turned on Developer mode for this check, turn it off again. Refresh the webpage where you use 7Targets and reopen the side panel.
+
+If the older version still appears, quit and reopen Chrome, then check again. If your organization manages Chrome and the update controls are unavailable, contact your IT administrator.
 
 ## Add selected rows from Lusha or another table {#rows}
 
